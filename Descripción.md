@@ -1,5 +1,5 @@
 ***
-**Lenguaje de Programación:**
+**Lenguaje:**
 
 Para el presente proyecto he optado por el uso de Scala,  lenguaje de programación muy versátil y multiparadigma que combina aspectos de la programación orientada a objetos y la programación funcional. Fue creado con el objetivo de ser un lenguaje conciso, expresivo y altamente escalable. 
 
