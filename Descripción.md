@@ -1,9 +1,11 @@
 ***
-**Lenguaje de Programación: **
+**Lenguaje de Programación:**
 
 Para el presente proyecto he optado por el uso de Scala,  lenguaje de programación muy versátil y multiparadigma que combina aspectos de la programación orientada a objetos y la programación funcional. Fue creado con el objetivo de ser un lenguaje conciso, expresivo y altamente escalable. 
 
- **Inicio: **
+ **Código:**
+
+ **Inicio:**
 Una vez creada nuestra base de datos debemos conectar las dependencias, esto mediante SBT (Scala Build Tool) con la siguiente línea de código:
 
 ```scala
@@ -11,7 +13,7 @@ Una vez creada nuestra base de datos debemos conectar las dependencias, esto med
 libraryDependencies += "mysql" % "mysql-connector-java" % "8.0.23"
 
 ```
- **Código: **
+
 
 Luego de Haber configurado estos parámetros, empezaremos a codificar, diseñamos un menú que se imprimirá en pantalla para que el usuario pueda elegir que tabla visualizar de nuestra base de datos:
 
